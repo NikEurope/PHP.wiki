@@ -5,9 +5,8 @@ TEST
 
 [Apprendre le PHP](https://www.youtube.com/watch?v=8Lx8BCOq760&index=2&list=PLbLDQI0AILjIKXJLwu8X9SfhmklWpVhUz)
 
-https://www.youtube.com/watch?v=-UFIFbD2-sw&list=PLbLDQI0AILjIKXJLwu8X9SfhmklWpVhUz
 
-<?php
+`<?php
 
 // 1 Premier texte afichage
 
@@ -193,6 +192,10 @@ default : echo "La note n'est pas correcte";
 
 
 <!-- // 9 conditions -->
+`
+
+
+
 
 
 
