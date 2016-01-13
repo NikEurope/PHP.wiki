@@ -195,6 +195,27 @@ default : echo "La note n'est pas correcte";
 `
 
 
+Formulaire PHP
+
+<form action="ajout.php" method="get">
+    <input type="text" name="prenom">
+    <input type="text" name="nom">
+    <input type="text" name="mail">
+    <button>Ajouter</button>
+</form>
+
+Côté PHP, le traitement peut se faire une fois les variables récupérer via $_GET
+
+if( isset($_GET['nom']) && isset($_GET['prenom'])){
+    $connexion = mysqli_connect('localhost', 'root','secret') or die('Erreur de connexion BDD');
+    $requete = "INSERT INTO auteurs(`id`,`nom`,`prenom`,`mail`) ";
+    $resultat = mysqli_query($connexion, $requete) or die ('Erreur de requête BDD');
+    echo $requete === true ? 'Le nouvel auteur a bien été ajouté' : 'Oooops :(';
+} else {
+    echo 'Données invalides';
+}
+
+
 
 
 
