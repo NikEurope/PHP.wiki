@@ -219,6 +219,50 @@ Côté PHP, le traitement peut se faire une fois les variables récupérer via $
 
 
 
+[PHP Dates](http://php.net/manual/fr/function.date.php)
+
+PHP/MySQL : Gestion de date
+
+PHP
+
+    Datetime Format de date
+
+`define( "B", "<br/>" );`
+
+`$date = new DateTime();`
+`echo $date->format('D-M-Y').B;`
+
+`$date = new DateTime('2012/12/31');`
+`echo $date->format('d-M-Y H:i:s').B;`
+
+`$date = new DateTime('01/12/2012 00:01:03');`
+`echo $date->format('d-m-Y H:i:s').B;`
+
+    Timestamp : entier représentant le nb de sec écoulées depuis 1/1/1970 MYSQL sait traiter les timestamps
+
+MYSQL
+
+    YEAR
+    DATE
+    TIME
+    DATETIME
+    TIMESTAMP
+
+`SELECT id, titre FROM articles WHERE publication_date = "2016-04-01";`
+`SELECT id, titre FROM articles WHERE last_update >= "2016-04-01 11:28:32";`
+
+`UPDATE articles SET last_update = NOW();`
+
+:memo Dates en SQL - OC
+
+PHP/MYSQL
+
+    Stockage en DATETIME
+
+`$mysqldate = date( 'Y-m-d H:i:s', $phpdate );`
+`$phpdate = strtotime( $mysqldate );`
+
+
 
 
 
