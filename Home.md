@@ -6,13 +6,12 @@ TEST
 [Apprendre le PHP](https://www.youtube.com/watch?v=8Lx8BCOq760&index=2&list=PLbLDQI0AILjIKXJLwu8X9SfhmklWpVhUz)
 
 
-``<?php`
+`<?php
 
-`// 1 Premier texte afichage`
+// 1 Premier texte afichage
 
 
-`echo "Hello SIMPLON \"SIMPLON\"!<br />";`
-
+echo "Hello SIMPLON \"SIMPLON\"!<br />";`
 
 
 
